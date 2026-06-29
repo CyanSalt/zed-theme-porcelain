@@ -1,0 +1,51 @@
+{
+  "name": "zed-theme-porcelain",
+  "description": "Porcelain theme for Zed",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "files": [
+    "themes/*",
+    "extension.toml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsx ./scripts/index.mts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CyanSalt/zed-theme-porcelain.git"
+  },
+  "author": "CyanSalt",
+  "bugs": {
+    "url": "https://github.com/CyanSalt/zed-theme-porcelain/issues"
+  },
+  "homepage": "https://github.com/CyanSalt/zed-theme-porcelain#readme",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^24.15.0",
+      "onFail": "error"
+    },
+    "packageManager": [
+      {
+        "name": "pnpm",
+        "version": "^11.0.0",
+        "onFail": "error"
+      },
+      {
+        "name": "npm",
+        "onFail": "ignore"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@cyansalt/eslint-config": "^4.6.0",
+    "@cyansalt/tsconfig": "^3.0.2",
+    "@types/node": "^24.13.2",
+    "colord": "^2.9.3",
+    "eslint": "^10.6.0",
+    "typescript": "^5.9.3"
+  }
+}
